@@ -1,0 +1,41 @@
+{
+  "name": "smart-lab-os",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SMART LAB OS (Smart Laboratory Operating System) — One Platform. Every Experiment.",
+  "packageManager": "pnpm@10.26.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:web": "pnpm --filter @smart-lab-os/web dev",
+    "dev:mobile": "pnpm --filter @smart-lab-os/mobile start",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "supabase:init": "supabase init",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:status": "supabase status",
+    "supabase:migration:new": "supabase migration new",
+    "supabase:verify": "node scripts/verify-supabase.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^22.13.10",
+    "eslint": "^9.22.0",
+    "eslint-config-prettier": "^10.1.1",
+    "prettier": "^3.5.3",
+    "supabase": "^2.20.12",
+    "turbo": "^2.4.4",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vitest": "^3.0.9"
+  }
+}

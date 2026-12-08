@@ -1,0 +1,2 @@
+-- SMART LAB OS — Seed Data Placeholder
+-- Schema migrations and seed data will be added after database schema approval.

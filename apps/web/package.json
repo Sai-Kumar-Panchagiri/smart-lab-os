@@ -1,0 +1,32 @@
+{
+  "name": "@smart-lab-os/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.1.0",
+    "@smart-lab-os/api-client": "workspace:*",
+    "@smart-lab-os/core": "workspace:*",
+    "@smart-lab-os/design-tokens": "workspace:*",
+    "@smart-lab-os/validation": "workspace:*",
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.1",
+    "next": "^15.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
+    "typescript": "^5.8.2"
+  }
+}

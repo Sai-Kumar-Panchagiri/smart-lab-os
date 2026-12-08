@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "SMART LAB OS",
+    "slug": "smart-lab-os",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartlabos.app"
+    },
+    "android": {
+      "package": "com.smartlabos.app"
+    }
+  }
+}
